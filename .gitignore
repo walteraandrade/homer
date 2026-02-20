@@ -1,0 +1,7 @@
+homer
+*.db
+config.toml
+.agents/
+.claude/
+.context/
+.cursor/
